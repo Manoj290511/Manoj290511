@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Arcade Contributions
 
 on:
   schedule:
@@ -14,10 +14,10 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
 
     steps:
-      - name: Generate github-contribution-grid-snake.svg
+      - name: Generate Contribution Snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -25,7 +25,14 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Push to output branch
+      - name: Generate Pac-Man Contribution Graph SVGs
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: 'pacman'
+          hide_month_labels: 'false'
+
+      - name: Push all SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

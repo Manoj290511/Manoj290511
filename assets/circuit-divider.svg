@@ -1,21 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 34" width="850" height="34" role="img" aria-label="Animated Circuit Divider">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 34" width="850" height="34" role="img" aria-label="Animated Glitch Circuit Divider">
   <defs>
     <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
-      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.5" />
-      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.9" />
-      <stop offset="70%" stop-color="#34d399" stop-opacity="0.5" />
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#ec4899" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#34d399" stop-opacity="0.55" />
       <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
     </linearGradient>
+    <style>
+      @keyframes coreJitter {
+        0%, 88%, 100% { transform: translateX(0); }
+        90% { transform: translateX(-3px); }
+        92% { transform: translateX(3px); }
+        94% { transform: translateX(0); }
+      }
+      .core-glitch { animation: coreJitter 4.5s steps(1, end) infinite; }
+    </style>
   </defs>
 
   <path d="M 10 17 L 370 17 L 388 7 L 462 7 L 480 17 L 840 17" fill="none" stroke="url(#divLine)" stroke-width="1.5" />
-  <path d="M 388 27 L 462 27" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" />
+  <path d="M 388 27 L 462 27" fill="none" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1" />
 
-  <!-- Center Diamond Core -->
-  <polygon points="425,9 433,17 425,25 417,17" fill="#0b1120" stroke="#a855f7" stroke-width="1.5">
-    <animate attributeName="stroke" values="#38bdf8;#a855f7;#34d399;#38bdf8" dur="4s" repeatCount="indefinite" />
-  </polygon>
+  <!-- Center Diamond Core with Glitch Burst -->
+  <g class="core-glitch">
+    <polygon points="425,9 433,17 425,25 417,17" fill="#0b1120" stroke="#ec4899" stroke-width="1.5">
+      <animate attributeName="stroke" values="#38bdf8;#ec4899;#34d399;#38bdf8" dur="4s" repeatCount="indefinite" />
+    </polygon>
+  </g>
 
   <!-- Dual Symmetrical Traveling Light Pulses -->
   <circle r="3" fill="#38bdf8">
