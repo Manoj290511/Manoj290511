@@ -43,12 +43,12 @@
       <rect x="2" y="2" width="846" height="296" rx="18" />
     </clipPath>
 
-    <!-- Glitch horizontal slice bands for MANOJ title -->
+    <!-- Glitch horizontal slice bands for hero title (wide enough for full name) -->
     <clipPath id="glitchTop">
-      <rect x="40" y="74" width="220" height="26" />
+      <rect x="40" y="74" width="550" height="26" />
     </clipPath>
     <clipPath id="glitchBot">
-      <rect x="40" y="100" width="220" height="32" />
+      <rect x="40" y="100" width="550" height="32" />
     </clipPath>
 
     <!-- Typing clip paths for 3 cycling phrases (12s total cycle, 4s each) -->
@@ -247,9 +247,9 @@
       </g>
     </g>
 
-    <!-- Handle Pill with Glitch Accent -->
-    <rect x="264" y="92" width="146" height="30" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5" />
-    <text x="337" y="112" text-anchor="middle" class="hero-handle">@Manoj290511</text>
+    <!-- Handle Pill with Glitch Accent (Top-Right, clear of full name) -->
+    <rect x="658" y="22" width="146" height="28" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5" />
+    <text x="731" y="41" text-anchor="middle" class="hero-handle">@Manoj290511</text>
 
     <!-- Multi-Phrase Typing Command Box -->
     <rect x="46" y="158" width="440" height="42" rx="10" fill="#090f1d" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2" />
