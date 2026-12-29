@@ -236,14 +236,14 @@
     <!-- RGB Chromatic Glitch Title ("MANOJ") -->
     <g>
       <!-- Cyan & Magenta Glitch Ghost Layers -->
-      <text x="46" y="122" class="hero-name glitch-c" fill="#22d3ee">MANOJ</text>
-      <text x="46" y="122" class="hero-name glitch-m" fill="#ec4899">MANOJ</text>
+      <text x="46" y="122" class="hero-name glitch-c" fill="#22d3ee">MANOJKUMAR</text>
+      <text x="46" y="122" class="hero-name glitch-m" fill="#ec4899">MANOJKUMAR</text>
       <!-- Sliced Top & Bottom Tear Layers -->
       <g clip-path="url(#glitchTop)">
-        <text x="46" y="122" class="hero-name glitch-top" fill="url(#titleGrad)">MANOJ</text>
+        <text x="46" y="122" class="hero-name glitch-top" fill="url(#titleGrad)">MANOJKUMAR</text>
       </g>
       <g clip-path="url(#glitchBot)">
-        <text x="46" y="122" class="hero-name glitch-bot" fill="url(#titleGrad)">MANOJ</text>
+        <text x="46" y="122" class="hero-name glitch-bot" fill="url(#titleGrad)">MANOJKUMAR</text>
       </g>
     </g>
 
@@ -281,7 +281,7 @@
     <g opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.665;0.666;0.985;1" dur="12s" repeatCount="indefinite" />
       <g clip-path="url(#typeClip3)">
-        <text x="88" y="184" class="typed-line">Engineering Clean &amp; Fast Web UIs</text>
+        <text x="88" y="184" class="typed-line">Building Clean &amp; Fast Web UIs</text>
       </g>
       <rect class="cursor-blink" x="88" y="169" width="2.5" height="19" rx="1" fill="#34d399">
         <animate attributeName="x" values="88;88;384;384;88" keyTimes="0;0.666;0.80;0.96;1" dur="12s" repeatCount="indefinite" />
@@ -293,7 +293,7 @@
     <text x="115" y="233" text-anchor="middle" class="chip-text">FRONTEND DEV</text>
 
     <rect x="196" y="216" width="138" height="26" rx="6" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.45" />
-    <text x="265" y="233" text-anchor="middle" class="chip-text">UI ARCHITECT</text>
+    <text x="265" y="233" text-anchor="middle" class="chip-text">UI Design</text>
 
     <rect x="346" y="216" width="140" height="26" rx="6" fill="#0f172a" stroke="#34d399" stroke-opacity="0.45" />
     <text x="416" y="233" text-anchor="middle" class="chip-text">MOTION &amp; CSS</text>
