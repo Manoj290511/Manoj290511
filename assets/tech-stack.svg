@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 215" width="850" height="215" role="img" aria-label="Tech Stack: Angular, TypeScript, JavaScript, CSS, React">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <style>
+      .heading {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        fill: #94a3b8;
+        letter-spacing: 2px;
+      }
+      .card-title {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: 15px;
+        font-weight: 700;
+        fill: #f1f5f9;
+        text-anchor: middle;
+      }
+      .card-sub {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 11px;
+        fill: #94a3b8;
+        text-anchor: middle;
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      .c1 { animation: floatY 3.6s ease-in-out infinite 0s; }
+      .c2 { animation: floatY 3.6s ease-in-out infinite 0.4s; }
+      .c3 { animation: floatY 3.6s ease-in-out infinite 0.8s; }
+      .c4 { animation: floatY 3.6s ease-in-out infinite 1.2s; }
+      .c5 { animation: floatY 3.6s ease-in-out infinite 1.6s; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="848" height="213" rx="16" fill="url(#panelBg)" stroke="#1e293b" stroke-width="1.5" />
+  <text x="425" y="34" text-anchor="middle" class="heading">CORE TECHNOLOGIES &amp; LANGUAGES</text>
+
+  <!-- 1. ANGULAR -->
+  <g class="c1" transform="translate(20, 52)">
+    <rect width="146" height="140" rx="14" fill="#111827" stroke="#dd0031" stroke-opacity="0.55" stroke-width="1.4" />
+    <rect x="28" y="0" width="90" height="2.5" rx="1.2" fill="#dd0031" />
+    <!-- Angular Shield Icon -->
+    <g transform="translate(73, 52)">
+      <polygon points="0,-24 22,-16 18,14 0,24 -18,14 -22,-16" fill="#dd0031" fill-opacity="0.2" stroke="#dd0031" stroke-width="1.8" />
+      <path d="M 0 -13 L -11 11 L -6.5 11 L -4 5 L 4 5 L 6.5 11 L 11 11 Z M -2.5 1 L 0 -5.5 L 2.5 1 Z" fill="#f87171" />
+    </g>
+    <text x="73" y="103" class="card-title">Angular</text>
+    <text x="73" y="122" class="card-sub">SPA Framework</text>
+  </g>
+
+  <!-- 2. TYPESCRIPT -->
+  <g class="c2" transform="translate(186, 52)">
+    <rect width="146" height="140" rx="14" fill="#111827" stroke="#3178c6" stroke-opacity="0.65" stroke-width="1.4" />
+    <rect x="28" y="0" width="90" height="2.5" rx="1.2" fill="#3178c6" />
+    <!-- TS Icon -->
+    <g transform="translate(50, 29)">
+      <rect width="46" height="46" rx="8" fill="#3178c6" fill-opacity="0.22" stroke="#60a5fa" stroke-width="1.8" />
+      <text x="23" y="31" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="19" font-weight="800" fill="#60a5fa">TS</text>
+    </g>
+    <text x="73" y="103" class="card-title">TypeScript</text>
+    <text x="73" y="122" class="card-sub">Typed JS</text>
+  </g>
+
+  <!-- 3. JAVASCRIPT -->
+  <g class="c3" transform="translate(352, 52)">
+    <rect width="146" height="140" rx="14" fill="#111827" stroke="#f7df1e" stroke-opacity="0.55" stroke-width="1.4" />
+    <rect x="28" y="0" width="90" height="2.5" rx="1.2" fill="#f7df1e" />
+    <!-- JS Icon -->
+    <g transform="translate(50, 29)">
+      <rect width="46" height="46" rx="8" fill="#f7df1e" fill-opacity="0.18" stroke="#facc15" stroke-width="1.8" />
+      <text x="23" y="31" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="19" font-weight="800" fill="#fde047">JS</text>
+    </g>
+    <text x="73" y="103" class="card-title">JavaScript</text>
+    <text x="73" y="122" class="card-sub">ESNext / DOM</text>
+  </g>
+
+  <!-- 4. CSS -->
+  <g class="c4" transform="translate(518, 52)">
+    <rect width="146" height="140" rx="14" fill="#111827" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.4" />
+    <rect x="28" y="0" width="90" height="2.5" rx="1.2" fill="#38bdf8" />
+    <!-- CSS Icon -->
+    <g transform="translate(73, 52)">
+      <polygon points="-18,-21 18,-21 14,15 0,21 -14,15" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-width="1.8" />
+      <text x="0" y="6" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="800" fill="#7dd3fc">{ }</text>
+    </g>
+    <text x="73" y="103" class="card-title">CSS</text>
+    <text x="73" y="122" class="card-sub">Motion &amp; Layout</text>
+  </g>
+
+  <!-- 5. REACT -->
+  <g class="c5" transform="translate(684, 52)">
+    <rect width="146" height="140" rx="14" fill="#111827" stroke="#61dafb" stroke-opacity="0.6" stroke-width="1.4" />
+    <rect x="28" y="0" width="90" height="2.5" rx="1.2" fill="#61dafb" />
+    <!-- Spinning React Atom -->
+    <g transform="translate(73, 52)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite" />
+        <ellipse cx="0" cy="0" rx="22" ry="8.5" fill="none" stroke="#61dafb" stroke-width="1.7" />
+        <ellipse cx="0" cy="0" rx="22" ry="8.5" fill="none" stroke="#61dafb" stroke-width="1.7" transform="rotate(60)" />
+        <ellipse cx="0" cy="0" rx="22" ry="8.5" fill="none" stroke="#61dafb" stroke-width="1.7" transform="rotate(-60)" />
+      </g>
+      <circle cx="0" cy="0" r="4" fill="#61dafb" />
+    </g>
+    <text x="73" y="103" class="card-title">React</text>
+    <text x="73" y="122" class="card-sub">Hooks &amp; UI</text>
+  </g>
+</svg>

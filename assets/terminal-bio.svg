@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 285" width="850" height="285" role="img" aria-label="Manoj290511 Terminal Bio">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b101b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+
+    <style>
+      .term-title {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12.5px;
+        fill: #94a3b8;
+      }
+      .code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 14px;
+      }
+      .prompt { fill: #34d399; font-weight: 700; }
+      .cmd { fill: #e2e8f0; font-weight: 600; }
+      .key { fill: #38bdf8; }
+      .str { fill: #fbbf24; }
+      .brace { fill: #94a3b8; }
+      .tag { fill: #c084fc; }
+
+      @keyframes revealLine {
+        from { opacity: 0; transform: translateY(6px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .l1 { opacity: 0; animation: revealLine 0.5s ease forwards 0.2s; }
+      .l2 { opacity: 0; animation: revealLine 0.5s ease forwards 0.6s; }
+      .l3 { opacity: 0; animation: revealLine 0.5s ease forwards 1.0s; }
+      .l4 { opacity: 0; animation: revealLine 0.5s ease forwards 1.4s; }
+      .l5 { opacity: 0; animation: revealLine 0.5s ease forwards 1.8s; }
+      .l6 { opacity: 0; animation: revealLine 0.5s ease forwards 2.2s; }
+      .l7 { opacity: 0; animation: revealLine 0.5s ease forwards 2.6s; }
+      .l8 { opacity: 0; animation: revealLine 0.5s ease forwards 3.0s; }
+      .cursor { animation: blink 1s infinite; }
+    </style>
+  </defs>
+
+  <!-- Terminal Window -->
+  <rect x="1" y="1" width="848" height="283" rx="16" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.5" />
+
+  <!-- Top Bar -->
+  <path d="M 1 17 Q 1 1 17 1 L 833 1 Q 849 1 849 17 L 849 42 L 1 42 Z" fill="#111827" />
+  <line x1="1" y1="42" x2="849" y2="42" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Traffic Lights -->
+  <circle cx="24" cy="22" r="6" fill="#ef4444" />
+  <circle cx="44" cy="22" r="6" fill="#f59e0b" />
+  <circle cx="64" cy="22" r="6" fill="#10b981" />
+  <text x="325" y="26" class="term-title">manoj@Manoj290511: ~/profile.json</text>
+
+  <!-- Terminal Content -->
+  <g class="code">
+    <g class="l1">
+      <text x="28" y="76"><tspan class="prompt">➜ ~ </tspan><tspan class="cmd">cat profile.json</tspan></text>
+    </g>
+
+    <g class="l2">
+      <text x="28" y="106"><tspan class="brace">{</tspan></text>
+    </g>
+
+    <g class="l3">
+      <text x="52" y="134"><tspan class="key">"name"</tspan><tspan class="brace">: </tspan><tspan class="str">"Manoj"</tspan><tspan class="brace">,</tspan></text>
+    </g>
+
+    <g class="l4">
+      <text x="52" y="162"><tspan class="key">"bio"</tspan><tspan class="brace">: </tspan><tspan class="str">"Passionate frontend developer crafting sleek, responsive &amp; accessible web apps."</tspan><tspan class="brace">,</tspan></text>
+    </g>
+
+    <g class="l5">
+      <text x="52" y="190">
+        <tspan class="key">"languages"</tspan><tspan class="brace">: [ </tspan>
+        <tspan class="tag">"Angular"</tspan><tspan class="brace">, </tspan>
+        <tspan class="tag">"TypeScript"</tspan><tspan class="brace">, </tspan>
+        <tspan class="tag">"JavaScript"</tspan><tspan class="brace">, </tspan>
+        <tspan class="tag">"CSS"</tspan><tspan class="brace">, </tspan>
+        <tspan class="tag">"React"</tspan>
+        <tspan class="brace"> ],</tspan>
+      </text>
+    </g>
+
+    <g class="l6">
+      <text x="52" y="218"><tspan class="key">"currently"</tspan><tspan class="brace">: </tspan><tspan class="str">"Leveling up component architecture, state patterns &amp; UI motion"</tspan></text>
+    </g>
+
+    <g class="l7">
+      <text x="28" y="244"><tspan class="brace">}</tspan></text>
+    </g>
+
+    <g class="l8">
+      <text x="28" y="268"><tspan class="prompt">➜ ~ </tspan></text>
+      <rect class="cursor" x="64" y="254" width="9" height="17" rx="1.5" fill="#38bdf8" />
+    </g>
+  </g>
+</svg>
