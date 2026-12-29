@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 34" width="850" height="34" role="img" aria-label="Animated Circuit Divider">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#34d399" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <path d="M 10 17 L 370 17 L 388 7 L 462 7 L 480 17 L 840 17" fill="none" stroke="url(#divLine)" stroke-width="1.5" />
+  <path d="M 388 27 L 462 27" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" />
+
+  <!-- Center Diamond Core -->
+  <polygon points="425,9 433,17 425,25 417,17" fill="#0b1120" stroke="#a855f7" stroke-width="1.5">
+    <animate attributeName="stroke" values="#38bdf8;#a855f7;#34d399;#38bdf8" dur="4s" repeatCount="indefinite" />
+  </polygon>
+
+  <!-- Dual Symmetrical Traveling Light Pulses -->
+  <circle r="3" fill="#38bdf8">
+    <animateMotion dur="2.8s" repeatCount="indefinite" path="M 417 17 L 388 7 L 370 17 L 10 17" />
+  </circle>
+  <circle r="3" fill="#34d399">
+    <animateMotion dur="2.8s" repeatCount="indefinite" path="M 433 17 L 462 7 L 480 17 L 840 17" />
+  </circle>
+</svg>

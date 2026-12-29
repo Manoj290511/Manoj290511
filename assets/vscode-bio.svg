@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 320" width="850" height="320" role="img" aria-label="Manoj290511 VS Code TypeScript Bio">
+  <defs>
+    <linearGradient id="ideBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="100%" stop-color="#0c1222" />
+    </linearGradient>
+
+    <clipPath id="ideClip">
+      <rect x="2" y="2" width="846" height="316" rx="14" />
+    </clipPath>
+
+    <style>
+      .win-title {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: 12px;
+        fill: #94a3b8;
+      }
+      .sidebar-hdr {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: 10.5px;
+        font-weight: 700;
+        fill: #64748b;
+        letter-spacing: 1.1px;
+      }
+      .tree-item {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        fill: #94a3b8;
+      }
+      .tree-active {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        font-weight: 700;
+        fill: #e2e8f0;
+      }
+      .tab-text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11.5px;
+        fill: #64748b;
+      }
+      .tab-active {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        fill: #e2e8f0;
+      }
+      .ln {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 13px;
+        fill: #475569;
+        text-anchor: end;
+      }
+      .code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 13.5px;
+      }
+      .kw { fill: #c084fc; font-weight: 600; }
+      .ty { fill: #38bdf8; }
+      .id { fill: #e2e8f0; }
+      .prop { fill: #7dd3fc; }
+      .str { fill: #fbbf24; }
+      .tag { fill: #34d399; }
+      .punc { fill: #94a3b8; }
+      .cmt { fill: #64748b; font-style: italic; }
+      .status-txt {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 600;
+        fill: #cbd5e1;
+      }
+
+      @keyframes lineIn {
+        from { opacity: 0; transform: translateX(8px); }
+        to { opacity: 1; transform: translateX(0); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .r1 { opacity: 0; animation: lineIn 0.45s ease forwards 0.2s; }
+      .r2 { opacity: 0; animation: lineIn 0.45s ease forwards 0.5s; }
+      .r3 { opacity: 0; animation: lineIn 0.45s ease forwards 0.8s; }
+      .r4 { opacity: 0; animation: lineIn 0.45s ease forwards 1.1s; }
+      .r5 { opacity: 0; animation: lineIn 0.45s ease forwards 1.4s; }
+      .r6 { opacity: 0; animation: lineIn 0.45s ease forwards 1.7s; }
+      .r7 { opacity: 0; animation: lineIn 0.45s ease forwards 2.0s; }
+      .r8 { opacity: 0; animation: lineIn 0.45s ease forwards 2.3s; }
+      .r9 { opacity: 0; animation: lineIn 0.45s ease forwards 2.6s; }
+      .cursor { animation: blink 0.9s infinite; }
+      .live-dot { animation: pulse 1.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#ideClip)">
+    <!-- Window Base -->
+    <rect width="850" height="320" fill="url(#ideBg)" />
+
+    <!-- Top Title Bar -->
+    <rect x="0" y="0" width="850" height="36" fill="#0b1120" />
+    <line x1="0" y1="36" x2="850" y2="36" stroke="#1e293b" stroke-width="1" />
+    <circle cx="22" cy="18" r="5.5" fill="#ef4444" />
+    <circle cx="40" cy="18" r="5.5" fill="#f59e0b" />
+    <circle cx="58" cy="18" r="5.5" fill="#10b981" />
+    <text x="425" y="22" text-anchor="middle" class="win-title">profile.ts — Manoj290511 — Visual Studio Code</text>
+
+    <!-- Left Explorer Sidebar -->
+    <rect x="0" y="36" width="188" height="258" fill="#080d18" />
+    <line x1="188" y1="36" x2="188" y2="294" stroke="#1e293b" stroke-width="1" />
+    <text x="16" y="58" class="sidebar-hdr">EXPLORER</text>
+    <text x="16" y="80" class="tree-active">▾ MANOJ290511</text>
+    <text x="26" y="104" class="tree-item">▾ src</text>
+
+    <!-- Active File Highlight -->
+    <rect x="0" y="114" width="188" height="26" fill="#1e293b" fill-opacity="0.7" />
+    <rect x="0" y="114" width="3" height="26" fill="#38bdf8" />
+    <text x="42" y="131" class="tree-active" fill="#38bdf8">TS  profile.ts</text>
+
+    <text x="42" y="157" class="tree-item">NG  angular.mod.ts</text>
+    <text x="42" y="181" class="tree-item">⚛   react.ui.tsx</text>
+    <text x="42" y="205" class="tree-item">#   motion.css</text>
+    <text x="26" y="229" class="tree-item">⚙   tsconfig.json</text>
+
+    <!-- Editor Tab Bar -->
+    <rect x="188" y="36" width="662" height="32" fill="#090f1d" />
+    <line x1="188" y1="68" x2="850" y2="68" stroke="#1e293b" stroke-width="1" />
+    <!-- Active Tab -->
+    <rect x="188" y="36" width="142" height="32" fill="#0c1222" />
+    <rect x="188" y="36" width="142" height="2.5" fill="#38bdf8" />
+    <text x="206" y="56" class="tab-active">TS  profile.ts</text>
+    <!-- Inactive Tabs -->
+    <text x="352" y="56" class="tab-text">stack.config.ts</text>
+    <text x="488" y="56" class="tab-text">motion.css</text>
+
+    <!-- Active Line Highlight -->
+    <rect x="188" y="186" width="662" height="24" fill="#1e293b" fill-opacity="0.35" />
+
+    <!-- Line Numbers -->
+    <g class="ln">
+      <text x="220" y="96">01</text>
+      <text x="220" y="122">02</text>
+      <text x="220" y="148">03</text>
+      <text x="220" y="174">04</text>
+      <text x="220" y="200">05</text>
+      <text x="220" y="226">06</text>
+      <text x="220" y="252">07</text>
+      <text x="220" y="278">08</text>
+    </g>
+
+    <!-- Code Content -->
+    <g class="code">
+      <g class="r1">
+        <text x="236" y="96"><tspan class="cmt">// Developer profile configuration</tspan></text>
+      </g>
+
+      <g class="r2">
+        <text x="236" y="122">
+          <tspan class="kw">export const </tspan><tspan class="id">manoj</tspan><tspan class="punc">: </tspan><tspan class="ty">Developer</tspan><tspan class="punc"> = {</tspan>
+        </text>
+      </g>
+
+      <g class="r3">
+        <text x="256" y="148">
+          <tspan class="prop">name</tspan><tspan class="punc">: </tspan><tspan class="str">"Manoj"</tspan><tspan class="punc">,</tspan>
+          <tspan class="cmt">  // @Manoj290511</tspan>
+        </text>
+      </g>
+
+      <g class="r4">
+        <text x="256" y="174">
+          <tspan class="prop">bio</tspan><tspan class="punc">: </tspan><tspan class="str">"Building fast, modern &amp; accessible web apps"</tspan><tspan class="punc">,</tspan>
+        </text>
+      </g>
+
+      <g class="r5">
+        <text x="256" y="200">
+          <tspan class="prop">languages</tspan><tspan class="punc">: [</tspan>
+          <tspan class="tag">"Angular"</tspan><tspan class="punc">, </tspan>
+          <tspan class="tag">"TypeScript"</tspan><tspan class="punc">, </tspan>
+          <tspan class="tag">"JavaScript"</tspan><tspan class="punc">, </tspan>
+          <tspan class="tag">"CSS"</tspan><tspan class="punc">, </tspan>
+          <tspan class="tag">"React"</tspan><tspan class="punc">],</tspan>
+        </text>
+      </g>
+
+      <g class="r6">
+        <text x="256" y="226">
+          <tspan class="prop">craft</tspan><tspan class="punc">: </tspan><tspan class="str">"Component Architecture + UI Motion"</tspan><tspan class="punc">,</tspan>
+        </text>
+      </g>
+
+      <g class="r7">
+        <text x="256" y="252">
+          <tspan class="prop">status</tspan><tspan class="punc">: </tspan><tspan class="str">"READY_TO_COLLABORATE"</tspan>
+        </text>
+      </g>
+
+      <g class="r8">
+        <text x="236" y="278"><tspan class="punc">};</tspan></text>
+      </g>
+
+      <g class="r9">
+        <rect class="cursor" x="258" y="264" width="2.5" height="17" rx="1" fill="#38bdf8" />
+      </g>
+    </g>
+
+    <!-- Bottom Status Bar -->
+    <rect x="0" y="294" width="850" height="26" fill="#0f172a" />
+    <line x1="0" y1="294" x2="850" y2="294" stroke="#1e293b" stroke-width="1" />
+    <rect x="0" y="294" width="96" height="26" fill="#0284c7" />
+    <text x="48" y="311" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#ffffff">⎇ main*</text>
+    <circle class="live-dot" cx="116" cy="307" r="3.5" fill="#34d399" />
+    <text x="128" y="311" class="status-txt">0 Errors  |  0 Warnings</text>
+    <text x="640" y="311" class="status-txt">TypeScript 5.x   UTF-8   LF</text>
+  </g>
+
+  <rect x="2" y="2" width="846" height="316" rx="14" fill="none" stroke="#1e293b" stroke-width="1.5" />
+</svg>
