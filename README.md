@@ -19,6 +19,9 @@
   <a href="mailto:manoj.mailbox.29@gmail.com">
     <img src="https://img.shields.io/badge/Email-Say_Hello-050811?style=for-the-badge&logo=gmail&logoColor=34d399" alt="Email" />
   </a>
+  <a href="https://portfolio-blue-gamma-36.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-Live_Demo-07070b?style=for-the-badge&logo=vercel&logoColor=ff1e42" alt="Live Portfolio" />
+</a>
 </p>
 
 <!-- Animated Glitch Circuit Divider -->
